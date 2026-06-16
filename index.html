@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lopez Design & Renovations</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f0f0f;
+      color: white;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+      url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a');
+      background-size: cover;
+      background-position: center;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #ddd;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .cta {
+      background: #1f1f1f;
+      padding: 25px;
+      border-radius: 12px;
+      margin-top: 30px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-top: 10px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      border: none;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      background: #ff5a1f;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #e14d18;
+    }
+
+    .info {
+      text-align: center;
+      margin-top: 20px;
+      color: #aaa;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="hero">
+    <h1>Lopez Design & Renovations</h1>
+    <p>Modern Bathroom & Kitchen Remodeling in Miami</p>
+  </div>
+
+  <div class="container">
+
+    <h2>Get Your Free Estimate</h2>
+    <p>Fill out the form below and we’ll contact you ASAP.</p>
+
+    <div class="cta">
+      <form action="https://formsubmit.co/aurixmeta@gmail.com" method="POST">
+
+        <!-- hidden settings -->
+        <input type="hidden" name="_subject" value="New Remodeling Lead!">
+        <input type="hidden" name="_captcha" value="false">
+
+        <label>Name</label>
+        <input type="text" name="name" required>
+
+        <label>Phone Number</label>
+        <input type="tel" name="phone" placeholder="(305) 123-4567" required>
+
+        <label>Email</label>
+        <input type="email" name="email" required>
+
+        <label>Project Details</label>
+        <textarea name="message" rows="4" placeholder="Tell us about your bathroom or kitchen project..." required></textarea>
+
+        <button type="submit">Get Free Estimate</button>
+
+      </form>
+    </div>
+
+    <p class="info">
+      Serving Miami • Bathroom Remodels • Kitchen Renovations • Full Home Upgrades
+    </p>
+
+  </div>
+
+</body>
+</html>
